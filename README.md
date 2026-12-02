@@ -1,32 +1,24 @@
 # Python Learning Journey
 
-This repository contains my Python programming practice as a second-year Computer Science and Engineering student.
+My Python programming practice as a second-year Computer Science and Engineering student.
 
-## Topics Covered
+## Repository structure
+- `01-Python-Fundamentals/` — introductory Python programs
+- `02-Lists-Tuples-Dictionaries/` — collections and frequency counting
+- `03-Functions/` — functions, parameters and return values
+- `04-OOP/` — classes, objects and methods
+- `05-DSA/` — beginner problem-solving exercises
+- `Notes/` — study notes on Python, AI/ML and Django
 
-- Python Fundamentals
-- Lists, Tuples and Dictionaries
-- Functions
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms (DSA)
-- Basic Problem Solving
+## Topics covered
+Python basics, lists, tuples, dictionaries, functions, OOP and introductory DSA.
 
-## Repository Structure
+## Run a program
+Install Python 3, open a terminal in the relevant folder, and run:
+```bash
+python filename.py
+```
 
-- `Python-Basics/` – Basic Python programs
-- `Python-Functions/` – Function-based programs
-- `Python-OOP/` – Classes and objects
-- `DSA-Python/` – Problem-solving practice
-- `Notes/` – Learning notes and reference material
+These are learning exercises. Similar exercises are retained when their contents differ; exact duplicate files are excluded.
 
-## Goal
-
-To improve my programming, problem-solving and software development skills through regular practice.
-
-## Technologies
-
-- Python
-- Git
-- GitHub
-
-This repository will be updated as I continue learning.
+I will keep updating this repository as I progress with Python, Django, DSA and AI/ML.
